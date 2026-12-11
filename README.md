@@ -1,6 +1,7 @@
 # Collinearity-Aware Power-Transformed K-Means++ Clustering for Unsupervised Morphological Rice Variety Grouping
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25083304.svg)](https://doi.org/10.5281/zenodo.25083304)
 
 Reproducible Python experimental pipeline, statistical tests, deployment artifact, and `pgfplots` data tables supporting the manuscript:
 
@@ -47,8 +48,8 @@ The script automatically loads `Rice_Cammeo_Osmancik.arff` from `./dataset/` if 
 
 ## Archiving on GitHub & Zenodo
 
-1. Repository URL: `https://github.com/Ofuk/rice-kmeans-collinearity-yj`.
-2. Connect GitHub to [Zenodo](https://zenodo.org/), enable the repository toggle, and publish a GitHub Release (`v1.0.0`) to mint the permanent Zenodo DOI.
+1. Repository URL: https://github.com/Ofuk/rice-kmeans-collinearity-yj
+2. Permanent Zenodo Archive DOI: https://doi.org/10.5281/zenodo.25083304
 
 ## Dataset Attribution
 
