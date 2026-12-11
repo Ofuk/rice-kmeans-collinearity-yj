@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software or experimental data, please cite it as below."
+title: "Collinearity-Aware Power-Transformed K-Means++ Clustering for Unsupervised Morphological Rice Variety Grouping"
+type: software
+authors:
+  - family-names: Ulhaq
+    given-names: M. Adli
+    affiliation: "Universitas Islam Negeri Sultan Syarif Kasim Riau"
+  - family-names: Zacky
+    given-names: Muhammad
+    affiliation: "Universitas Islam Negeri Sultan Syarif Kasim Riau"
+  - family-names: Putra
+    given-names: Irfan Nurfathoni
+    affiliation: "Universitas Islam Negeri Sultan Syarif Kasim Riau"
+version: 1.0.0
+date-released: 2026-12-11
+license: MIT
+repository-code: "https://github.com/Ofuk/rice-kmeans-collinearity-yj"
+keywords:
+  - k-means++
+  - collinearity pruning
+  - yeo-johnson transformation
+  - crisp-dm
+  - rice variety clustering
